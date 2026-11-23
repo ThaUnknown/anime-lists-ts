@@ -181789,7 +181789,7 @@
     "mal_id": 48585,
     "simkl_id": 1579945,
     "themoviedb_id": 812225,
-    "tvdb_id": null
+    "tvdb_id": 331753
   },
   {
     "type": "TV",
@@ -267623,6 +267623,7 @@
   },
   {
     "type": "UNKNOWN",
+    "anilist_id": 220167,
     "mal_id": 63960
   },
   {
