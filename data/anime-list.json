@@ -223194,6 +223194,51 @@
     }
   },
   {
+    "anidb_id": 20417,
+    "themoviedb_id": 287028,
+    "tvdb_id": 461714,
+    "season": {
+      "tmdb": 2,
+      "tvdb": 2
+    }
+  },
+  {
+    "anidb_id": 20480,
+    "themoviedb_id": 338827,
+    "tvdb_id": 483938,
+    "season": {
+      "tmdb": 1,
+      "tvdb": 1
+    }
+  },
+  {
+    "anidb_id": 20495,
+    "themoviedb_id": 339051,
+    "tvdb_id": 484002,
+    "season": {
+      "tmdb": 1,
+      "tvdb": 1
+    }
+  },
+  {
+    "anidb_id": 20515,
+    "themoviedb_id": 341023,
+    "tvdb_id": 484794,
+    "season": {
+      "tmdb": 1,
+      "tvdb": 1
+    }
+  },
+  {
+    "anidb_id": 20568,
+    "themoviedb_id": 343645,
+    "tvdb_id": 485696,
+    "season": {
+      "tmdb": 1,
+      "tvdb": 1
+    }
+  },
+  {
     "type": "SPECIAL",
     "anilist_id": 142051,
     "anime-planet_id": "raise-a-suilen-nvade-show",
