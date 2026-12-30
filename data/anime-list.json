@@ -223346,9 +223346,27 @@
     }
   },
   {
+    "anidb_id": 20521,
+    "themoviedb_id": 341099,
+    "tvdb_id": 484832,
+    "season": {
+      "tmdb": 1,
+      "tvdb": 1
+    }
+  },
+  {
     "anidb_id": 20568,
     "themoviedb_id": 343645,
     "tvdb_id": 485696,
+    "season": {
+      "tmdb": 1,
+      "tvdb": 1
+    }
+  },
+  {
+    "anidb_id": 20618,
+    "themoviedb_id": 297921,
+    "tvdb_id": 486528,
     "season": {
       "tmdb": 1,
       "tvdb": 1
